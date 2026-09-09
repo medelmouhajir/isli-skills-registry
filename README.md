@@ -15,6 +15,7 @@ To add a skill to this registry:
     - `isli-skill.yaml`: The manifest defining your skill and its tools.
     - `Dockerfile`: Instructions to build your skill container.
     - A web server exposing the required endpoints.
+    - `CHANGELOG.md`: (Recommended) ISLI parses this file to display update notes in the Board UI.
 3.  Add an entry to `index.json` in this repository:
 
 ```json
@@ -52,6 +53,18 @@ runtime:
 auth:
   type: "internal_jwt"               # Required for verification by Core
 
+config:
+  - key: API_KEY
+    label: "Service API Key"
+    description: "API key for the external service"
+    required: true
+    secret: true                       # Will be encrypted at rest in the DB
+  - key: WORKER_COUNT
+    label: "Worker Count"
+    default: "4"
+    required: false
+    secret: false
+
 tools:
   - name: "my_tool_action"
     description: "What this specific tool does"
@@ -63,6 +76,12 @@ tools:
         query: { type: "string" }
       required: ["query"]
 ```
+
+#### Supported Categories
+
+The `category` field helps organize skills within the ISLI Board UI. You can use any custom 32-character slug, but it is highly recommended to use one of the standard categories for better grouping and icon matching:
+
+- `web`, `content`, `workspace`, `communication`, `memory`, `kanban`, `engineering`, `audio`, `database`, `git`, `system`, `automation`, `custom`.
 
 ### Container Contract
 
@@ -84,6 +103,21 @@ All incoming requests from the ISLI Core API will include an `X-Internal-Auth` h
 2.  **Installation**: When "Install" is clicked, ISLI Core clones the Git repo and validates the `isli-skill.yaml`.
 3.  **Activation**: ISLI Core builds the Docker image and starts the container on the internal `isli_default` network.
 4.  **Auto-Registration**: The Agent SDK automatically fetches the manifest from Core and registers the tools with the LLM.
+
+### Skill Configuration Options
+
+Skills can declare a `config` schema in their manifest. This allows users to securely provide configuration values (like API keys) via the ISLI Board UI without modifying your code.
+
+- **Secure Storage:** Fields marked with `secret: true` are encrypted at rest using AES-256-GCM.
+- **Environment Variables:** When your skill container starts (or restarts upon a config change), these values are decrypted and injected directly into your container as environment variables.
+- **Resurrection Semantics:** Changing a configuration value instantly recreates the container with the new environment variables; it does not trigger a full Docker rebuild.
+
+### Best Practices & Requirements
+
+- **Health Checks (`/health`):** This is critical. During installation and updates, ISLI probes this endpoint (default every 3s for up to 60s). If it fails, the installation errors out, or an update is rolled back. Ensure it responds quickly and accurately reflects your service's readiness.
+- **Versioning and Updates:** ISLI supports a Blue/Green update flow. When releasing a new version, bump the `version` string in `isli-skill.yaml` and document changes in `CHANGELOG.md`. ISLI will build the new container in the background and only route traffic to it once its `/health` check passes.
+- **Repository Size:** ISLI clones your repository on installation. Keep the repository size small to avoid hitting the default git clone timeout (60 seconds).
+- **Execution Timeouts:** Tool invocations are proxied by ISLI Core, which has a default proxy timeout of 120 seconds. Ensure your skill's endpoints respond within this window to prevent timeouts.
 
 ### Legacy Support
 
