@@ -100,5 +100,15 @@
       "git_url": "https://github.com/medelmouhajir/gemini-image-generation-wan",
       "tags": ["image", "gemini", "generation", "media"],
       "version": "v1.1.0"
-    }
+    }, 
+{
+      "id": "auto-parts-vin-finder",
+      "name": "Multi-Source VIN Auto Parts Finder",
+      "description": "Searches multiple accessible OEM and aftermarket auto parts sources by VIN and returns categorized vehicle specs, part groups, and
+      OEM/aftermarket references.",
+      "author": "itpcoder-cyber",
+      "git_url": "https://github.com/itpcoder-cyber/auto-parts-vin-finder",
+      "tags": ["automotive", "vin", "parts", "scraper", "web"],
+      "version": "v1.0.0"
+    } 
   ]
