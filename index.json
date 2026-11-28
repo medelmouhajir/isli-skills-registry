@@ -101,13 +101,13 @@
       "tags": ["image", "gemini", "generation", "media"],
       "version": "v1.1.0"
     }, 
-{
-      "id": "auto-parts-vin-finder",
-      "name": "Multi-Source VIN Auto Parts Finder",
-      "description": "Searches multiple accessible OEM and aftermarket auto parts sources by VIN and returns categorized vehicle specs, part groups, and OEM/aftermarket references.",
-      "author": "itpcoder-cyber",
-      "git_url": "https://github.com/itpcoder-cyber/auto-parts-vin-finder",
-      "tags": ["automotive", "vin", "parts", "scraper", "web"],
-      "version": "v1.0.0"
-    } 
+    {
+          "id": "video-generator-openrouter",
+          "name": "OpenRouter Video Generator",
+          "description": "Generate videos from text prompts, images, videos, and audio using OpenRouter video models with configurable duration, quality, and aspect ratio.",
+          "author": "ISLI AI",
+          "git_url": "https://github.com/medelmouhajir/video-generator-openrouter",
+          "tags": ["video", "openrouter", "generation", "media", "content"],
+          "version": "v1.0.0"
+        }
   ]
