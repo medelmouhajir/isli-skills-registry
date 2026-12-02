@@ -1,121 +1,205 @@
 [
-    {
-      "id": "autocar-api",
-      "name": "AutoCar API Connector",
-      "description": "Connects to the AutoCar Software API with explicit tools to manage invoices, customers, work orders, and inventory.",
-      "author": "AutoCar Software",
-      "git_url": "https://github.com/medelmouhajir/autocar-api-skill",
-      "tags": ["erp", "workspace", "api", "automation"],
-      "version": "v1.2.0"
-   },
-    {
-      "id": "moroccan-law-skill-isli",
-      "name": "Moroccan Law Search Skill",
-      "description": "A specialized ISLI-compatible skill for searching through Moroccan legal documents in Arabic. It utilizes fuzzy matching and automated article number extraction to provide precise legal references.",
-      "author": "MedELMOUHAJIR",
-      "git_url": "https://github.com/medelmouhajir/moroccan-law-skill-isli",
-      "tags": ["erp", "workspace", "api", "automation"],
-      "version": "v1.2.0"
-   },
-    {
-      "id": "moroccan-cassation-search",
-      "name": "Moroccan Cassation Court Search",
-      "description": "Search and retrieve decisions from the Moroccan Court of Cassation (juriscassation.cspj.ma), jurisprudence.ma, and adala.justice.gov.ma.",
-      "author": "ISLI Developer",
-      "git_url": "https://github.com/medelmouhajir/ISLI_LAW_SKILL_BETA",
-      "tags": ["law", "morocco", "search", "web"]
-    },
-    {
-      "id": "maroc-marches-publics-scanner",
-      "name": "Maroc Marchés Publics Scanner",
-      "description": "Search and retrieve open Moroccan public procurement announcements from marchespublics.gov.ma",
-      "author": "ISLI Community",
-      "git_url": "https://github.com/medelmouhajir/ISLI_MARCHE_PUBLIC_SCANNER",
-      "tags": ["procurement", "morocco", "web", "scraper"]
-    },
-    {
-      "id": "bam-fx-rates-wan",
-      "name": "Bank Al-Maghrib Exchange Rates",
-      "description": "Fetches live Moroccan Dirham (MAD) exchange rates and monetary statistics from the Central Bank of Morocco (BAM). Essential for e-commerce, ERP, and accounting agents.",
-        "author": "ISLI Community",
-        "git_url": "https://github.com/medelmouhajir/bam-fx-rates-wan",
-        "tags": ["morocco", "api", "currency"],
-        "version": "v1.0.0"
-    },
-    {
-      "id": "data-gov-ma-connector",
-      "name": "National Open Data Portal Connector — Morocco",
-      "description": "Read-only connector to data.gov.ma (CKAN). Search datasets, browse organizations/groups, and discover downloadable resources for Moroccan market research.",
-      "author": "ISLI AI",
-      "git_url": "https://github.com/medelmouhajir/data-gov-ma-connector",
-      "tags": ["morocco", "open-data", "ckan", "market-research"]
-    },
-    {
-      "id": "anapec-job-market-wan",
-      "name": "ANAPEC Job Market Scraper",
-      "description": "Scrapes live job postings from ANAPEC, providing labor market signals (sector, region, contract type) for HR and business-advisory workflows.",
-      "author": "ISLI AI",
-      "git_url": "https://github.com/medelmouhajir/anapec-job-market-wan",
-      "tags": ["web", "scraper", "job-market", "hr"]
-    },
-    {
-      "id": "n8n-orchestrator-wan",
-      "name": "n8n Orchestrator WAN",
-      "description": "Full n8n instance management. Create, update, and manage workflows and executions programmatically with strict pre-commit JSON schema validation.",
-      "author": "medelmouhajir",
-      "git_url": "https://github.com/medelmouhajir/n8n-orchestrator-wan",
-      "tags": ["automation", "orchestrator", "utility"]
-    },
-    {
-      "id": "cndp-compliance-checklist",
-      "name": "CNDP Compliance Checklist",
-      "description": "Data protection compliance assistant for Morocco's Law 09-08 and CNDP guidelines.",
-      "author": "Antigravity",
-      "git_url": "https://github.com/medelmouhajir/cndp-compliance-checklist",
-      "tags": ["legal", "morocco"]
-    },
-    {
-      "id": "zernio-social-media",
-      "name": "Zernio Social Media Posting",
-      "description": "Comprehensive skill to use and manage zernio.com social media posting, scheduling, profiles, connected accounts, queue configurations, analytics, and inbox comments.",
-      "author": "Antigravity AI",
-      "git_url": "https://github.com/medelmouhajir/zernio-social-media-wan",
-      "tags": ["social", "content", "posting", "analytics", "marketing", "api"],
-      "version": "v1.1.0"
-    },
-    {
-      "id": "claude-code-manager-wan",
-      "name": "Claude Code Manager WAN",
-      "description": "Control Claude Code from ISLI agents. Dispatch one-shot and persistent terminal/coding tasks to a local Claude Code CLI, optionally via a custom launch command, and expose them through an ISLI v2.0 skill with an MCP bridge.",
-      "author": "ISLI AI",
-      "git_url": "https://github.com/medelmouhajir/claude-code-manager-wan",
-      "tags": ["automation", "mcp", "terminal", "coding"],
-      "version": "v1.0.0"
-    },
-    {
-      "id": "gemini-image-generation",
-      "name": "Image Generator with Gemini WAN",
-      "description": "Generate and modify images from text prompts and optional reference images using Google Gemini.",
-      "author": "ISLI AI",
-      "git_url": "https://github.com/medelmouhajir/gemini-image-generation-wan",
-      "tags": ["image", "gemini", "generation", "media"],
-      "version": "v1.1.0"
-    }, 
-    {
-          "id": "video-generator-openrouter",
-          "name": "OpenRouter Video Generator",
-          "description": "Generate videos from text prompts, images, videos, and audio using OpenRouter video models with configurable duration, quality, and aspect ratio.",
-          "author": "ISLI AI",
-          "git_url": "https://github.com/medelmouhajir/video-generator-openrouter",
-          "tags": ["video", "openrouter", "generation", "media", "content"],
-          "version": "v1.0.0"
-        }, 
-{
-          "id": "freelancer-ma-manager",
-          "name": "Freelancer.ma Manager",
-          "description": "Search and filter missions on freelancer.ma, inspect mission details, authenticate, manage account/dashboard, submit offers, and publish missions.",
-          "author": "ISLI Community",
-          "git_url": "https://github.com/itpcoder-cyber/freelancer-ma-manager",
-          "tags": ["freelance", "morocco", "web", "automation", "scraper"]
-        } 
-  ]
+  {
+    "id": "autocar-api",
+    "name": "AutoCar API Connector",
+    "description": "Connects to the AutoCar Software API with explicit tools to manage invoices, customers, work orders, and inventory.",
+    "author": "AutoCar Software",
+    "git_url": "https://github.com/medelmouhajir/autocar-api-skill",
+    "tags": [
+      "erp",
+      "workspace",
+      "api",
+      "automation"
+    ],
+    "version": "v1.2.0"
+  },
+  {
+    "id": "moroccan-law-skill-isli",
+    "name": "Moroccan Law Search Skill",
+    "description": "A specialized ISLI-compatible skill for searching through Moroccan legal documents in Arabic. It utilizes fuzzy matching and automated article number extraction to provide precise legal references.",
+    "author": "MedELMOUHAJIR",
+    "git_url": "https://github.com/medelmouhajir/moroccan-law-skill-isli",
+    "tags": [
+      "erp",
+      "workspace",
+      "api",
+      "automation"
+    ],
+    "version": "v1.2.0"
+  },
+  {
+    "id": "moroccan-cassation-search",
+    "name": "Moroccan Cassation Court Search",
+    "description": "Search and retrieve decisions from the Moroccan Court of Cassation (juriscassation.cspj.ma), jurisprudence.ma, and adala.justice.gov.ma.",
+    "author": "ISLI Developer",
+    "git_url": "https://github.com/medelmouhajir/ISLI_LAW_SKILL_BETA",
+    "tags": [
+      "law",
+      "morocco",
+      "search",
+      "web"
+    ]
+  },
+  {
+    "id": "maroc-marches-publics-scanner",
+    "name": "Maroc Marchés Publics Scanner",
+    "description": "Search and retrieve open Moroccan public procurement announcements from marchespublics.gov.ma",
+    "author": "ISLI Community",
+    "git_url": "https://github.com/medelmouhajir/ISLI_MARCHE_PUBLIC_SCANNER",
+    "tags": [
+      "procurement",
+      "morocco",
+      "web",
+      "scraper"
+    ]
+  },
+  {
+    "id": "bam-fx-rates-wan",
+    "name": "Bank Al-Maghrib Exchange Rates",
+    "description": "Fetches live Moroccan Dirham (MAD) exchange rates and monetary statistics from the Central Bank of Morocco (BAM). Essential for e-commerce, ERP, and accounting agents.",
+    "author": "ISLI Community",
+    "git_url": "https://github.com/medelmouhajir/bam-fx-rates-wan",
+    "tags": [
+      "morocco",
+      "api",
+      "currency"
+    ],
+    "version": "v1.0.0"
+  },
+  {
+    "id": "data-gov-ma-connector",
+    "name": "National Open Data Portal Connector — Morocco",
+    "description": "Read-only connector to data.gov.ma (CKAN). Search datasets, browse organizations/groups, and discover downloadable resources for Moroccan market research.",
+    "author": "ISLI AI",
+    "git_url": "https://github.com/medelmouhajir/data-gov-ma-connector",
+    "tags": [
+      "morocco",
+      "open-data",
+      "ckan",
+      "market-research"
+    ]
+  },
+  {
+    "id": "anapec-job-market-wan",
+    "name": "ANAPEC Job Market Scraper",
+    "description": "Scrapes live job postings from ANAPEC, providing labor market signals (sector, region, contract type) for HR and business-advisory workflows.",
+    "author": "ISLI AI",
+    "git_url": "https://github.com/medelmouhajir/anapec-job-market-wan",
+    "tags": [
+      "web",
+      "scraper",
+      "job-market",
+      "hr"
+    ]
+  },
+  {
+    "id": "n8n-orchestrator-wan",
+    "name": "n8n Orchestrator WAN",
+    "description": "Full n8n instance management. Create, update, and manage workflows and executions programmatically with strict pre-commit JSON schema validation.",
+    "author": "medelmouhajir",
+    "git_url": "https://github.com/medelmouhajir/n8n-orchestrator-wan",
+    "tags": [
+      "automation",
+      "orchestrator",
+      "utility"
+    ]
+  },
+  {
+    "id": "cndp-compliance-checklist",
+    "name": "CNDP Compliance Checklist",
+    "description": "Data protection compliance assistant for Morocco's Law 09-08 and CNDP guidelines.",
+    "author": "Antigravity",
+    "git_url": "https://github.com/medelmouhajir/cndp-compliance-checklist",
+    "tags": [
+      "legal",
+      "morocco"
+    ]
+  },
+  {
+    "id": "zernio-social-media",
+    "name": "Zernio Social Media Posting",
+    "description": "Comprehensive skill to use and manage zernio.com social media posting, scheduling, profiles, connected accounts, queue configurations, analytics, and inbox comments.",
+    "author": "Antigravity AI",
+    "git_url": "https://github.com/medelmouhajir/zernio-social-media-wan",
+    "tags": [
+      "social",
+      "content",
+      "posting",
+      "analytics",
+      "marketing",
+      "api"
+    ],
+    "version": "v1.1.0"
+  },
+  {
+    "id": "claude-code-manager-wan",
+    "name": "Claude Code Manager WAN",
+    "description": "Control Claude Code from ISLI agents. Dispatch one-shot and persistent terminal/coding tasks to a local Claude Code CLI, optionally via a custom launch command, and expose them through an ISLI v2.0 skill with an MCP bridge.",
+    "author": "ISLI AI",
+    "git_url": "https://github.com/medelmouhajir/claude-code-manager-wan",
+    "tags": [
+      "automation",
+      "mcp",
+      "terminal",
+      "coding"
+    ],
+    "version": "v1.0.0"
+  },
+  {
+    "id": "gemini-image-generation",
+    "name": "Image Generator with Gemini WAN",
+    "description": "Generate and modify images from text prompts and optional reference images using Google Gemini.",
+    "author": "ISLI AI",
+    "git_url": "https://github.com/medelmouhajir/gemini-image-generation-wan",
+    "tags": [
+      "image",
+      "gemini",
+      "generation",
+      "media"
+    ],
+    "version": "v1.1.0"
+  },
+  {
+    "id": "video-generator-openrouter",
+    "name": "OpenRouter Video Generator",
+    "description": "Generate videos from text prompts, images, videos, and audio using OpenRouter video models with configurable duration, quality, and aspect ratio.",
+    "author": "ISLI AI",
+    "git_url": "https://github.com/medelmouhajir/video-generator-openrouter",
+    "tags": [
+      "video",
+      "openrouter",
+      "generation",
+      "media",
+      "content"
+    ],
+    "version": "v1.0.0"
+  },
+  {
+    "id": "freelancer-ma-manager",
+    "name": "Freelancer.ma Manager",
+    "description": "Search and filter missions on freelancer.ma, inspect mission details, authenticate, manage account/dashboard, submit offers, and publish missions.",
+    "author": "ISLI Community",
+    "git_url": "https://github.com/itpcoder-cyber/freelancer-ma-manager",
+    "tags": [
+      "freelance",
+      "morocco",
+      "web",
+      "automation",
+      "scraper"
+    ]
+  },
+  {
+    "id": "ilawyer-isli-skill",
+    "name": "iLawyer ISLI Skill",
+    "description": "Query and manage the lawyer.wan.ma law practice: clients, cases, appointments, time entries, invoices, firm profile, and staff.",
+    "author": "lawyer.wan.ma",
+    "git_url": "https://github.com/itpcoder-cyber/ilawyer-isli-skill",
+    "tags": [
+      "workspace",
+      "legal",
+      "law",
+      "practice-management"
+    ],
+    "version": "1.0.0"
+  }
+]
