@@ -1,4 +1,4 @@
-[
+7[
   {
     "id": "autocar-api",
     "name": "AutoCar API Connector",
@@ -201,5 +201,13 @@
       "practice-management"
     ],
     "version": "1.0.0"
-  }
+  }, 
+{
+      "id": "pos-wan-admin-skill",
+      "name": "POS.wan.ma Admin Skill",
+      "description": "SaaS Admin skill for pos.wan.ma: manage stores (companies), currencies, stocks/warehouses, users, platform diagnostics, audit logs, and reports.",
+      "author": "pos.wan.ma",
+      "git_url": "https://github.com/itpcoder-cyber/pos-wan-admin-skill",
+      "tags": ["workspace", "pos", "admin", "erp", "saas"],
+    } 
 ]
